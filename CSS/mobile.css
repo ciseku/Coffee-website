@@ -1,0 +1,17 @@
+#navbar{
+    flex-direction: column;
+    padding-top: 0.5rem;
+    padding-bottom: 0.75rem;
+    overflow: hidden;
+    height:90px ;
+}
+
+#Espresso .items{
+    flex-direction: column;
+}
+#Espresso .items .item{
+    width: 100% ;
+}
+.courses .course {
+    flex-direction: column;
+}

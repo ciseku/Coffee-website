@@ -1,0 +1,77 @@
+/* her tarafta kullanılacak classları buray ekle */
+.text-center{
+    text-align: center;
+}
+.headding-small{
+    font-size: 1.25rem;
+}
+.headding-medium{
+    font-size: 1.5rem;
+}
+.headding-big{
+    font-size: 1.75rem;
+}
+.sticky {
+    position: sticky;
+    top: 0;
+    z-index: 99
+}
+    
+/*Buttons */
+.btn{
+    margin-top: 1.25rem;
+    padding: 0.8rem 3rem ;
+    border-radius: 7px;
+    letter-spacing: 1px;
+}
+.btn-block{
+    width: 100%;
+    text-align: center;
+}
+.btn-primary{
+    background-color: #257ac4;
+}
+.btn-primary:hover{
+    color: #336ea2;
+    background-color: #fff;
+    border: 0.5px solid #336ea2;
+}
+.btn-dark{
+    background-color: #333;
+}
+.btn-dark:hover{
+    color: #fcf6f6;
+    background-color: #c16d6d;
+    border: 0.5px solid #000000;
+}
+/*Colors*/
+
+.bg-dark-brown{
+    background-color: rgb(96, 58, 58);
+}
+
+.bg-light-brown{
+    background-color: rgba(202, 164, 141, 0.304);
+}
+
+/* Container sayesinde büyük ekranda ortada durmuş oldu head kısmı */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/*Forms*/
+
+.form-group{
+    padding: 0.25rem 0;
+}
+.form-group label{
+    display: block;
+}
+.form-control{
+    width: 100%;
+    padding: 0.4rem;
+    font-size: 1rem;
+    resize: none; /*mesaj butonu genişlemesin diye*/
+    border-radius:5px ;
+}
